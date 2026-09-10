@@ -5,7 +5,7 @@ I am a final-year Software Engineering student at Adventist University of Centra
 ---
 
 ## 💻 Tech Stack
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,typescript,tailwindcss,postgresql,postman,github,git,gitlab,java,maven,npm,md,vercel,netlify,vscode,visualstudio,idea,wordpress,vite,anaconda,ai,photoshop)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,typescript,tailwindcss,postgresql,postman,github,git,gitlab,java,docker,maven,npm,md,vercel,netlify,vscode,visualstudio,idea,wordpress,vite,anaconda,ai,photoshop)](https://skillicons.dev)
 
 ---
 
