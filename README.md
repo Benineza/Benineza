@@ -5,7 +5,7 @@ I am a Software Engineering with a strong interest in software development and b
 ---
 
 ## 💻 Tech Stack
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,typescript,tailwindcss,postgresql,postman,github,git,gitlab,java,docker,maven,npm,md,dotnet,azure,powershell,visualstudio,vercel,netlify,vscode,visualstudio,idea,wordpress,vite,anaconda,ai,photoshop)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,typescript,tailwindcss,postgresql,postman,github,git,gitlab,java,docker,maven,npm,md,dotnet,azure,powershell,sqlserver,vercel,netlify,vscode,visualstudio,idea,wordpress,vite,anaconda,ai,photoshop)](https://skillicons.dev)
 
 ---
 
