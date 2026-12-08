@@ -1,6 +1,8 @@
 ## Hi,  I'm Moise Benineza
 
-I am a Software Engineering with a strong interest in software development and building modern digital solutions. I possess solid knowledge of software development principles, IT technical support and hands-on experience developing responsive web applications using HTML, CSS, JavaScript and React. I am passionate about creating efficient, user-friendly systems and continuously improving my technical skills through practical projects and real-world problem solving.
+Full-Stack Software Engineer specializing in building modern, scalable, and user-focused web applications. Experienced in developing responsive frontend interfaces with **React** and robust backend systems using **Java, Spring Boot, and PostgreSQL**.
+
+Passionate about designing reliable software solutions, building efficient RESTful APIs, and turning complex problems into practical digital products. Focused on clean code, maintainable architecture, and delivering software that creates real value.
 
 ---
 
